@@ -1,5 +1,5 @@
 datasets>=5.2.0
-transformers>=5.24.0
+transformers>=5.24.1
 torch>=2.15.0
 scikit-learn>=1.9.1
 peft>=0.22.0
